@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#092d38">
 <meta name="description" content="Fathima Hashim &amp; Firoz P S · Wedding · 3 April 2027, 5:30 PM · Kochi">
-<title>Fathima &amp; Firoz · Our wedding in Kochi</title>
+<title>Fathima and Firoz Wedding</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manjari:wght@400;700&amp;family=DM+Sans:wght@400;500;600&amp;display=swap">
@@ -29,12 +29,10 @@ h1,h2,h3,.italic{font:500 clamp(2.5rem,5vw,4rem)/1.1 var(--serif)}
 .tools{position:fixed;z-index:10;top:max(16px,env(safe-area-inset-top));right:4%;display:flex;pointer-events:none}
 .tools button,.tools a{pointer-events:auto;background:#061d2bbe;backdrop-filter:blur(12px);padding:8px 16px;font-size:.82rem;min-height:42px}
 .tools div{display:flex;gap:8px}
-#music{width:42px;padding:0;gap:3px}
-#music i{width:2px;height:16px;background:currentColor;transform:scaleY(.4);animation:meter .9s ease-in-out infinite alternate paused}
-#music i:nth-child(2){animation-delay:-.75s}
-#music i:nth-child(3){animation-delay:-.35s}
-#music[aria-pressed=true] i{animation-play-state:running}
-@keyframes meter{to{transform:scaleY(1)}}
+#music{width:42px;padding:0}
+#music[aria-pressed=true]{background:var(--gold);color:var(--sea);box-shadow:0 0 18px #ebc79050}
+#music[aria-pressed=true] svg{animation:lilt 2.8s ease-in-out infinite alternate}
+@keyframes lilt{from{rotate:-7deg}to{rotate:7deg}}
 body.locked{overflow:hidden}
 .locked .tools div{visibility:hidden}
 .tools.reading-form a{visibility:hidden;opacity:0;pointer-events:none}
@@ -358,7 +356,17 @@ input:focus,textarea:focus,select:focus{background:#fbe6ba12;border-color:var(--
   </defs>
 </svg>
 <nav class="tools" aria-label="Invitation controls">
-  <div><a class="pill" href="#rsvp">RSVP</a><button id="music" aria-label="Music" aria-pressed="false"><i></i><i></i><i></i><i></i></button></div>
+  <div>
+    <a class="pill" href="#rsvp">RSVP</a>
+    <button id="music" aria-label="Background music" aria-pressed="false" title="Play music">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M8 18V6L20 3V15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M8 6L20 3V6L8 9Z"/>
+        <ellipse cx="5.5" cy="18.5" rx="3.5" ry="2.8"/>
+        <ellipse cx="17.5" cy="15.5" rx="3.5" ry="2.8"/>
+      </svg>
+    </button>
+  </div>
 </nav>
 <div id="cover">
   <button id="open">
@@ -714,102 +722,47 @@ function countdown() {
 countdown();
 setInterval(countdown,1000);
 
-// Three-beat phrases in A Nahawand. Each pair gives an eighth-note offset and pitch.
-const melody=[
-  [[0,12],[3,15],[4,19]],[[0,17],[2.5,15],[4,14]],
-  [[0,12],[2,7],[4,8],[5,12]],[[0,11],[3,7]],
-  [[0,12],[2,15],[4,19]],[[0,22],[2,19],[4,17]],
-  [[0,15],[3,14],[4,12]],[[0,11],[4,7],[5,11]],
-  [[0,12],[1,14],[2,15],[4,19]],[[0,24],[3,22],[4,19]],
-  [[0,20],[2,19],[4,17]],[[0,15],[3,12]],
-  [[0,17],[2,15],[3,14],[4,12]],[[0,11],[2,8],[4,7]],
-  [[0,12],[3,7],[4,3]],[[0,0],[4,7],[5,11]]
-];
-const chords=[[-12,-5,3],[-2,5,10],[-4,0,3],[-5,-1,2],
-              [-12,-5,3],[-2,2,5],[-4,0,3],[-5,-1,2],
-              [-12,-5,3],[-9,-2,7],[-7,0,8],[-4,0,3],
-              [-7,0,8],[-5,-1,2],[-12,-5,3],[-12,-5,0]];
-function weddingMusic(ctx){
-  const master=ctx.createGain(), echo=ctx.createDelay();
-  const room=ctx.createGain(), tone=ctx.createBiquadFilter();
-  master.gain.value=0;
-  master.connect(ctx.destination);
-  tone.frequency.value=2700;
-  echo.delayTime.value=.44;
-  room.gain.value=.12;
-  tone.connect(master);
-  tone.connect(echo).connect(room).connect(master);
-  const eighth=60/68/2;
-  const pitch=n=>220*2**(n/12);
-  const strings=ctx.createPeriodicWave(new Float32Array(7),new Float32Array([0,1,.32,.21,.12,.07,.03]));
-  function note(at,hz,level,attack,length,hold=0,wave){
-    const osc=ctx.createOscillator(), env=ctx.createGain();
-    if(wave) osc.setPeriodicWave(wave);
-    osc.frequency.value=hz;
-    env.gain.setValueAtTime(0,at);
-    env.gain.linearRampToValueAtTime(level,at+attack);
-    if(hold) env.gain.linearRampToValueAtTime(level*.72,at+attack+hold);
-    env.gain.exponentialRampToValueAtTime(.0001,at+length);
-    osc.connect(env).connect(tone);
-    osc.start(at);
-    osc.stop(at+length);
-  }
-  function bar(at,index){
-    const phrase=index%melody.length;
-    const chord=chords[phrase];
-    const lift=phrase>=8 && phrase<14;
-    for(const [i,n] of chord.entries()){
-      const hz=pitch(n);
-      note(at,hz,.027,lift ? .55 : .95,4.1,1.2,strings);
-      note(at,hz*.997,.014,1.1,4,1,strings);
-      const pluck=at+i*eighth*(lift?1:2);
-      note(pluck,hz,.056,.012,2.2);
-      note(pluck,hz*2.004,.019,.01,.86);
-      if(lift) note(pluck+3*eighth,hz*2,.024,.014,1.45);
-    }
-    for(const [step,n] of melody[phrase]){
-      const start=at+step*eighth, hz=pitch(n);
-      const velocity=step===0?1:.72;
-      note(start,hz,.072*velocity,.021,3.5);
-      note(start+.004,hz*1.002,.031*velocity,.028,2.9);
-      note(start,hz*2.001,.021*velocity,.01,1.7);
-      note(start,hz*3.008,.008*velocity,.008,.7);
-    }
-  }
-  let next=ctx.currentTime+.06,index=0;
-  master.gain.linearRampToValueAtTime(.65,next+1.2);
-  function schedule(){
-    if(next<ctx.currentTime) next=ctx.currentTime+.04;
-    while(next<ctx.currentTime+1.8){
-      bar(next,index++);
-      next+=6*eighth;
-    }
-  }
-  schedule();
-  const timer=setInterval(schedule,400);
-  return ()=>{
-    clearInterval(timer);
-    master.gain.cancelAndHoldAtTime(ctx.currentTime);
-    master.gain.linearRampToValueAtTime(0,ctx.currentTime+.25);
-    setTimeout(()=>ctx.close(),300);
-  };
-}
-let stopMusic;
 const music=$('#music');
+const track=new Audio();
+const loopStart=48, loopEnd=198;
+track.preload='none';
+track.src='Maula Mere Maula (Anwar) - Various (DJJOhAL.Com).mp3';
+track.volume=.45;
+let loopTimer;
+function scheduleLoop(){
+  clearTimeout(loopTimer);
+  if(track.paused || track.seeking) return;
+  const remaining=loopEnd-track.currentTime;
+  if(remaining<=.005){
+    track.currentTime=loopStart;
+    return;
+  }
+  loopTimer=setTimeout(scheduleLoop,remaining*1000/track.playbackRate);
+}
+track.onplaying=()=>{
+  music.setAttribute('aria-pressed','true');
+  music.title='Stop music';
+  scheduleLoop();
+};
+track.onseeked=track.onratechange=scheduleLoop;
+track.ontimeupdate=()=>{
+  if(track.currentTime>=loopEnd) scheduleLoop();
+};
+track.onpause=()=>{
+  clearTimeout(loopTimer);
+  music.setAttribute('aria-pressed','false');
+  music.title='Play music';
+};
 music.onclick=async()=>{
-  music.disabled=true;
+  if(!track.paused){
+    track.pause();
+    return;
+  }
   try{
-    if(stopMusic){
-      stopMusic();
-      stopMusic=null;
-    }else{
-      const ctx=new AudioContext();
-      await ctx.resume();
-      stopMusic=weddingMusic(ctx);
-    }
-    music.setAttribute('aria-pressed',String(!!stopMusic));
-  }finally{
-    music.disabled=false;
+    track.currentTime=loopStart;
+    await track.play();
+  }catch(error){
+    if(error.name!=='AbortError') music.title='Music unavailable. Tap to retry.';
   }
 };
 function calendar(){
