@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#092d38">
+<meta name="description" content="Fathima Hashim &amp; Firoz P S · Wedding · 3 April 2027, 5:30 PM · Kochi">
+<title>Fathima &amp; Firoz · Our wedding in Kochi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manjari:wght@400;700&amp;family=DM+Sans:wght@400;500;600&amp;display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--sea:#071f2a;--cream:#fff4de;--gold:#ebc790;--mist:#c0d1d2;--line:#edcf9e47;--serif:"Cormorant Garamond",Georgia,serif;scroll-behavior:smooth;color-scheme:dark}
+body{margin:0;background:var(--sea);color:var(--cream);text-align:center;font:400 16px/1.65 "DM Sans",Arial,sans-serif}
+[hidden]{display:none!important}
+a,button{color:inherit;cursor:pointer;text-decoration:none;font:inherit;touch-action:manipulation}
+button{padding:0;background:none;border:0}
+:focus-visible{outline:3px solid #ffce84;outline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.italic{font:500 clamp(2.5rem,5vw,4rem)/1.1 var(--serif)}
+.italic{font-style:italic;font-size:1.45rem}
+.label{font-size:.71rem;line-height:1.7;text-transform:uppercase;letter-spacing:.24em;color:var(--gold);font-weight:500}
+.copy{max-width:490px;margin:16px auto;color:var(--mist);text-wrap:balance}
+.actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:28px}
+.pill,.tools button{border:1px solid var(--line);border-radius:40px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 24px;font-size:.89rem;transition:.3s}
+.primary,.pill:hover,.tools button:hover{background:var(--cream);color:var(--sea)}
+.primary:hover{background:var(--gold)}
+.tools{position:fixed;z-index:10;top:max(16px,env(safe-area-inset-top));right:4%;display:flex;pointer-events:none}
+.tools button,.tools a{pointer-events:auto;background:#061d2bbe;backdrop-filter:blur(12px);padding:8px 16px;font-size:.82rem;min-height:42px}
+.tools div{display:flex;gap:8px}
+#music{width:42px;padding:0;gap:3px}
+#music i{width:2px;height:16px;background:currentColor;transform:scaleY(.4);animation:meter .9s ease-in-out infinite alternate paused}
+#music i:nth-child(2){animation-delay:-.75s}
+#music i:nth-child(3){animation-delay:-.35s}
+#music[aria-pressed=true] i{animation-play-state:running}
+@keyframes meter{to{transform:scaleY(1)}}
+body.locked{overflow:hidden}
+.locked .tools div{visibility:hidden}
+.tools.reading-form a{visibility:hidden;opacity:0;pointer-events:none}
+@media(max-width:640px){
+  .tools.reading-form{right:3px;top:max(4px,env(safe-area-inset-top))}
+  .tools.reading-form #music{scale:.82;transform-origin:top right}
+}
+#cover{position:fixed;inset:0;z-index:9;background:linear-gradient(115deg,#123e47,#092d38 50%,#144650);display:grid;place-items:center;overflow:hidden;transition:opacity .75s .48s,visibility .75s .48s}
+#cover:before,#cover:after{content:"";position:absolute;inset:0;transition:transform 1s cubic-bezier(.65,0,.2,1)}
+#cover:before{background:linear-gradient(#051d27,#10343f);clip-path:polygon(0 100%,50% 43%,100% 100%)}
+#cover:after{background:linear-gradient(155deg,#1a505a,#0c313f 62%);clip-path:polygon(0 0,100% 0,50% 53%);transform-origin:top}
+#cover.open{opacity:0;visibility:hidden;pointer-events:none}
+#cover.open:after{transform:perspective(900px) rotateX(110deg)}
+#cover.open:before{transform:translateY(60%)}
+#open{position:absolute;inset:0;width:100%;height:100%;z-index:2;transition:opacity .4s,transform .6s;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.73' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.095' d='M0 0h180v180H0z'/%3E%3C/svg%3E")}
+.open #open{opacity:0;transform:scale(1.18)}
+#open:before{content:"";position:absolute;inset:clamp(12px,2vw,30px);border:1px solid #f1ce913d;outline:1px solid #f1ce911a;outline-offset:5px}
+#open>*{position:absolute;left:50%;transform:translate(-50%,-50%)}
+.address{top:27%;width:95%;font:italic 400 clamp(2.2rem,5vw,4rem)/1.2 var(--serif)}
+.address small{display:block;margin-bottom:12px;font-family:"DM Sans",sans-serif}
+.seal{top:53%;display:grid;place-items:center;width:clamp(96px,15vh,132px);aspect-ratio:1;border-radius:49% 54% 51% 48%;background:linear-gradient(135deg,#b37639,#ffe0a6 40%,#c18a46 75%,#f9d192);box-shadow:0 13px 26px #0006,inset 2px 3px 3px #ffe7b3,inset -3px -5px 4px #835324;color:#714416;font:600 2.1rem var(--serif);text-shadow:0 1px #fff4c0;transition:scale .4s;transform-origin:0 0}
+.seal:before,.seal:after{content:"";position:absolute;inset:10%;border:1px solid #8f592b;border-radius:50%;box-shadow:0 1px 2px #ffecaf,inset 0 2px 3px #82512466}
+.seal:after{inset:15%;border-style:dotted;box-shadow:none}
+#open:hover .seal{scale:1.05}
+.hint{top:calc(53% + clamp(84px,13vh,110px));width:95%;font-size:1.3rem}
+main{isolation:isolate;position:relative;overflow:clip;background:
+  radial-gradient(ellipse 55% 11% at 50% 10%,#38645699,transparent),
+  radial-gradient(ellipse 75% 14% at 0% 31%,#22645666,transparent),
+  radial-gradient(ellipse 90% 15% at 70% 49%,#68435255,transparent),
+  radial-gradient(ellipse 75% 15% at 86% 74%,#29615988,transparent),
+  linear-gradient(#061627,#103637 27%,#172936 46%,#102f37 65%,#092728 84%,#081827)}
+.night{position:fixed;inset:0;pointer-events:none;z-index:-2}
+#sky,.garden{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.garden{z-index:-1;overflow:hidden}
+.garden svg{position:absolute;top:0;left:0;overflow:visible}
+.garden svg+svg{left:auto;right:0;transform:scaleX(-1)}
+#top{position:relative;height:100svh;min-height:660px}
+.arch{position:absolute;top:7%;left:50%;translate:-50%;width:min(94vw,96svh,980px);height:90%;mask-image:linear-gradient(#000 65%,transparent);pointer-events:none}
+.arch path{vector-effect:non-scaling-stroke}
+.lantern{position:absolute;top:0;width:clamp(52px,9vw,128px);left:15%;transform-origin:50% 0;animation:sway 7s ease-in-out infinite alternate;pointer-events:none}
+.lantern.right{left:auto;right:15%;animation-delay:-4s}
+.lantern use{animation:flicker 4s ease-in-out infinite alternate}
+.hero{position:absolute;top:50%;left:0;translate:0 -50%;width:100%;padding:0 12px;text-shadow:0 2px 18px #12263855;transition:opacity 1.4s .65s,transform 1.4s .65s}
+.hero .moon{width:clamp(54px,9svh,86px);margin-bottom:3svh}
+.hero .ornament{width:110px;margin:3svh auto 0}
+.locked .hero{opacity:0;transform:translateY(25px)}
+.hero .label{color:#ffe0af}
+h1{font-size:min(10.6vw,9.4svh,98px);line-height:1.05;margin:3svh 0}
+h1 em{display:flex;align-items:center;justify-content:center;gap:18px;color:#ffd89d;font-size:.57em;margin:.12em 0}
+h1 em:before,h1 em:after{content:"";width:1.6em;height:1px;background:#ffd89d99}
+.hero .italic{font-size:clamp(1.22rem,3.2vh,2rem);text-wrap:balance}
+.down{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);white-space:nowrap}
+.down:after{content:"";display:block;width:12px;height:12px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);margin:6px auto}
+.chapter{padding:clamp(48px,6vw,80px) 22px;position:relative}
+.chapter h2{margin:12px auto 22px;text-wrap:balance}
+.ticket{position:relative;margin:32px auto 12px;max-width:440px;border:1px solid var(--gold);border-radius:90px 90px 8px 8px;overflow:hidden;padding:40px 12px 30px;background:#082630}
+.ticket strong{display:block;font:500 clamp(2rem,7vw,3.3rem) var(--serif)}
+#foil{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:opacity .65s}
+.revealed #foil{opacity:0;pointer-events:none}
+.link{color:var(--gold);font-size:.9rem;text-decoration:underline;text-underline-offset:5px;padding:8px}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);max-width:500px;margin:36px auto}
+.clock div+div{border-left:1px solid var(--line)}
+.clock b{display:block;font:500 clamp(2rem,7vw,3.8rem)/1 var(--serif);font-variant-numeric:lining-nums tabular-nums}
+.clock .label{font-size:clamp(.56rem,2vw,.72rem);letter-spacing:.12em}
+.blessing{padding:clamp(50px,7vw,94px) 28px}
+.blessing p{font:italic 500 clamp(1.65rem,4vw,2.7rem)/1.25 var(--serif);max-width:710px;margin:18px auto;text-wrap:balance}
+iframe{border:1px solid var(--line);border-radius:16px;display:block;width:min(100%,760px);height:280px;margin:28px auto 0;filter:saturate(.6) sepia(.18)}
+.panel{display:grid;gap:22px;max-width:510px;text-align:left;margin:36px auto 0}
+label,legend{font-size:.94rem;display:block}
+input,textarea,select{display:block;width:100%;padding:13px 16px;border-radius:12px;margin-top:7px;border:1px solid #ebddc65e;background:#ffffff0a;color:var(--cream);font:inherit;font-size:16px}
+option{background:var(--sea)}
+textarea{resize:vertical;min-height:98px}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{padding:0;margin-bottom:8px}
+.choices{display:flex;gap:10px;flex-wrap:wrap}
+.choices label{position:relative;flex:1;white-space:nowrap;padding:10px 14px;cursor:pointer}
+.choices input{position:absolute;opacity:0;width:1px}
+.choices label:has(:checked){background:var(--cream);color:var(--sea)}
+.choices label:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+.panel button:disabled{opacity:.65;cursor:wait}
+[role=alert]{text-align:center;color:#ffd69e}
+[role=alert]:empty{display:none}
+#summary{text-align:center;overflow-wrap:anywhere}
+footer{padding:70px 24px 22vh}
+footer h2{margin:22px auto;font-style:italic}
+:lang(ml) body,:lang(ml) .label,:lang(ml) h2,:lang(ml) h3,:lang(ml) .italic,:lang(ml) .blessing p{font-family:Manjari,sans-serif;letter-spacing:0;line-height:1.55}
+:lang(ml) h2{font-size:clamp(1.85rem,5vw,2.75rem)}
+:lang(ml) h3,:lang(ml) .italic{font-size:1.22rem}
+:lang(ml) .label{font-size:.93rem}
+:lang(ml) .clock .label{font-size:.78rem}
+@media(max-width:600px){
+  .hero .label{font-size:.63rem;letter-spacing:.15em}
+  :lang(ml) .hero .label{font-size:.85rem;letter-spacing:0}
+  h1{font-size:min(10.4vw,8svh);margin:22px auto}
+  .chapter{padding-inline:26px}
+  .lantern{left:5%;width:min(17vw,10svh)}
+  .lantern.right{right:5%}
+  .arch{top:12%;height:78%}
+  .hero .italic{font-size:1.13rem}
+}
+@media(max-height:690px){h1{font-size:min(10vw,55px)}.address{top:25%;font-size:1.8rem}}
+.botanical{position:absolute;width:min(40vw,35svh,340px);color:#eac68c;pointer-events:none}
+.botanical.first{top:0;left:0}
+.botanical.last{bottom:0;right:0;transform:rotate(180deg)}
+#cover .botanical{z-index:1;transition:opacity .4s}
+#cover.open .botanical{opacity:0}
+#open .address{top:25%;font-size:clamp(2.4rem,min(9.6vw,8svh),6rem)}
+.address small{font-style:normal;letter-spacing:.32em}
+#open .halo{top:53%;width:clamp(144px,24svh,210px);color:#efcf94}
+.halo svg{display:block;width:100%;animation:orbit 100s linear infinite}
+.hint{top:calc(53% + clamp(100px,16svh,140px));color:#ffe5bd}
+.seal{width:clamp(86px,13svh,116px);overflow:hidden}
+.seal i,.ticket:after{position:absolute;inset:0;pointer-events:none;content:"";background:linear-gradient(115deg,transparent 32%,#fff8df66 50%,transparent 68%);animation:shine 7s ease-in-out infinite}
+.ticket:after{animation-delay:-2s}
+.ticket.revealed:after{display:none}
+.ticket{outline:1px solid #edcf9e6e;outline-offset:6px;box-shadow:0 24px 50px #020e154d}
+.ticket.revealed strong{animation:bloom 1.25s ease both}
+.down:after{animation:beckon 2.7s ease-in-out infinite}
+.lights{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.lights i{display:block;position:absolute;border-radius:50%;box-shadow:0 0 8px 2px #ffdd9f60;background:#ffe4af;animation:float 8s ease-in-out infinite alternate}
+.chapter,.blessing,footer{position:relative}
+.thread{display:block;width:1px;height:76px;margin:0 auto 30px;background:linear-gradient(transparent,var(--gold));position:relative;transform-origin:top}
+.thread:after{content:"";position:absolute;bottom:0;left:-3px;background:var(--gold);width:7px;height:7px;transform:rotate(45deg)}
+#date{padding-top:12px}
+.blessing [lang=ar]{position:relative;max-width:760px;margin:auto;text-wrap:balance}
+.ornament{display:block;width:148px;margin:0 auto 24px;color:var(--gold);overflow:visible}
+.ornament path{stroke-dasharray:1;stroke-dashoffset:0}
+.arrived .ornament path{animation:draw 2.7s ease-out both}
+#venue iframe{width:min(100%,580px);border-radius:48px 48px 10px 10px;margin:34px auto;outline:1px solid var(--line);outline-offset:5px}
+#rsvp{padding-top:0}
+input,textarea,select{transition:background .35s,border-color .35s}
+input:focus,textarea:focus,select:focus{background:#fbe6ba12;border-color:var(--gold)}
+.primary{background:linear-gradient(115deg,#e8c188,#fff0d1,#efcf99);background-size:170%}
+.primary:hover{background-position:100%;transform:translateY(-2px)}
+.moon{display:block;width:78px;margin:0 auto 22px;filter:drop-shadow(0 0 16px #fccb8177);animation:drift 6s ease-in-out infinite alternate}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes shine{0%,50%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+@keyframes beckon{50%{translate:0 7px}}
+@keyframes sway{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes flicker{from{opacity:.8}to{opacity:1}}
+@keyframes float{from{opacity:.15;transform:translateY(6px)}to{opacity:.86;transform:translate(8px,-19px)}}
+@keyframes bloom{from{opacity:0;transform:translateY(12px) scale(.94)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes drift{to{transform:translateY(-7px) rotate(5deg)}}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes unfold{from{opacity:.58;translate:0 16px}to{opacity:1;translate:0 0}}
+  @supports (animation-timeline:view()){
+    :is(.chapter,.blessing,footer)>:is(h2,.label,.copy,.clock,.ticket,.italic,[lang=ar],p){
+      animation:unfold linear both;animation-timeline:view();animation-range:entry 0% cover 23%;
+    }
+    .night{animation:stars linear both;animation-timeline:scroll(root)}
+    @keyframes stars{from{transform:scale(1.2) translateY(7%)}to{transform:scale(1.2) translateY(-7%)}}
+    .thread{animation:extend linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+    @keyframes extend{from{transform:scaleY(0)}}
+  }
+}
+@media(max-height:550px){
+  #open .address{top:18%;font-size:1.9rem}
+  .address small{margin:0}
+  #open .halo{width:112px}
+  .seal{width:68px;font-size:1.45rem}
+  .hint{top:80%}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="petal" d="M0 0C-9-6-7-17 0-19C7-15 7-5 0 0Z" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width=".85"/>
+    <g id="jasmine">
+      <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+      <circle r="3" fill="currentColor"/>
+    </g>
+    <g id="leaf" stroke="currentColor" stroke-width=".9">
+      <path d="M0 0Q-6-25 26-37Q29-8 0 0Z" fill="currentColor" fill-opacity=".13"/>
+      <path d="M0 0Q11-10 26-37M8-10L9-23M13-17L21-21" fill="none"/>
+    </g>
+    <g id="spray">
+      <path d="M0 24Q115 73 249 21M42 39Q101 67 144 122M76 48Q141 83 205 62M115 92Q132 116 119 144" fill="none" stroke="currentColor" stroke-width="1.3"/>
+      <use href="#leaf" transform="translate(70 45) rotate(30) scale(.8)"/>
+      <use href="#leaf" transform="translate(106 50) rotate(86)"/>
+      <use href="#leaf" transform="translate(151 45) rotate(14) scale(.8)"/>
+      <use href="#leaf" transform="translate(175 41) rotate(55)"/>
+      <use href="#leaf" transform="translate(151 72) rotate(90) scale(.85)"/>
+      <use href="#leaf" transform="translate(124 99) rotate(54) scale(.64)"/>
+      <use href="#jasmine" transform="translate(119 49) rotate(24)"/>
+      <use href="#jasmine" transform="translate(202 62) scale(.71)"/>
+      <use href="#jasmine" transform="translate(145 122) scale(.63)"/>
+      <circle cx="249" cy="21" r="2.5" fill="currentColor"/>
+    </g>
+    <symbol id="corner" viewBox="0 0 265 265">
+      <use href="#spray"/><use href="#spray" transform="matrix(0 1 1 0 0 0)"/>
+      <use href="#jasmine" transform="translate(50 50) rotate(-18) scale(1.42)"/>
+    </symbol>
+    <g id="lace" fill="none" stroke="currentColor" stroke-width=".65">
+      <path d="M-11-62Q-18-80 0-96Q18-80 11-62M0-61Q-12-71 0-85Q12-71 0-61Z"/>
+      <circle cy="-74" r="2" fill="currentColor"/>
+    </g>
+    <radialGradient id="amber">
+      <stop stop-color="#fffade"/><stop offset=".38" stop-color="#ffd686"/><stop offset="1" stop-color="#c07828"/>
+    </radialGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#ffbc54" stop-opacity=".7"/><stop offset="1" stop-color="#ffb555" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="jade" x2="1" y2="1">
+      <stop stop-color="#396561"/><stop offset=".52" stop-color="#81aa81"/><stop offset="1" stop-color="#25504e"/>
+    </linearGradient>
+    <linearGradient id="silk" x2=".6" y2="1">
+      <stop stop-color="#fffced"/><stop offset=".62" stop-color="#f4dfb9"/><stop offset="1" stop-color="#ac7744"/>
+    </linearGradient>
+    <g id="lamp" stroke="#e6bd78" stroke-width="1.15" fill="none">
+      <path d="M60 0V135M57 53L60 45L63 53L60 61ZM56 100L60 90L64 100L60 110Z"/>
+      <circle cx="60" cy="138" r="4"/><circle cx="60" cy="183" r="60" fill="url(#aura)" stroke="none"/>
+      <path d="M38 162L60 144L82 162L77 207L60 218L43 207Z" fill="#362e26"/>
+      <path d="M43 166L51 172L53 206L46 202ZM54 172L60 163L66 172L65 207L60 211L55 207ZM69 172L77 166L74 202L67 206Z" fill="url(#amber)"/>
+      <path d="M36 162H84M44 157H76M42 205L60 215L78 205M60 218V244M56 228L60 222L64 228L60 235Z"/>
+      <circle cx="60" cy="246" r="2" fill="#ffdf91"/>
+    </g>
+    <g id="gardenLeaf">
+      <path d="M0 0C-14-32 6-54 26-66C32-43 35-14 0 0" fill="url(#jade)"/>
+      <path d="M0 0Q15-23 26-66M8-15L5-35M12-23L24-33M16-35L14-47" fill="none" stroke="#d7d79e" stroke-width=".85" opacity=".68"/>
+    </g>
+    <path id="silkPetal" d="M0 0C-11-10-13-25-2-30C5-33 15-17 0 0" fill="url(#silk)" stroke="#ffedc5" stroke-width=".6"/>
+    <g id="flower">
+      <use href="#silkPetal"/><use href="#silkPetal" transform="rotate(60)"/><use href="#silkPetal" transform="rotate(120)"/>
+      <use href="#silkPetal" transform="rotate(180)"/><use href="#silkPetal" transform="rotate(240)"/><use href="#silkPetal" transform="rotate(300)"/>
+      <circle r="5" fill="url(#amber)"/><circle r="2" fill="#a06323"/>
+    </g>
+    <g id="crescent" fill="#f7d59f">
+      <path d="M49 10A40 40 0 1 0 90 61A35 35 0 0 1 49 10"/>
+      <path d="M69 13Q70 30 83 31Q70 32 69 49Q68 32 55 31Q68 30 69 13M48 40L50 47L57 49L50 51L48 58L46 51L39 49L46 47Z"/>
+    </g>
+  </defs>
+</svg>
+<nav class="tools" aria-label="Invitation controls">
+  <div><a class="pill" href="#rsvp">RSVP</a><button id="music" aria-label="Music" aria-pressed="false"><i></i><i></i><i></i><i></i></button></div>
+</nav>
+<div id="cover">
+  <button id="open">
+    <span class="address"><small class="label" data-ml="വിവാഹ ക്ഷണം">Wedding invitation</small>Fathima &amp; Firoz</span>
+    <span class="halo" aria-hidden="true"><svg viewBox="-100 -100 200 200"><circle r="62" stroke="currentColor" fill="none"/></svg></span>
+    <span class="seal" aria-hidden="true">F&amp;F<i></i></span>
+    <span class="hint italic" data-ml="തുറക്കാൻ മുദ്രയിൽ തൊടുക">Touch the seal to open</span>
+  </button>
+</div>
+<main inert>
+  <div class="night" aria-hidden="true"><canvas id="sky"></canvas></div>
+  <div class="garden" aria-hidden="true"></div>
+  <header id="top" tabindex="-1">
+    <svg class="arch" viewBox="0 0 600 800" preserveAspectRatio="none" fill="none" stroke="#edc581" aria-hidden="true">
+      <path opacity=".66" d="M12 800V288C12 117 222 93 300 9C378 93 588 117 588 288V800"/>
+      <path opacity=".46" d="M22 800V288C22 128 222 105 300 21C378 105 578 128 578 288V800"/>
+      <path opacity=".6" stroke-dasharray="1 6" stroke-linecap="round" d="M32 800V288C32 138 222 118 300 33C378 118 568 138 568 288V800"/>
+    </svg>
+    <svg class="lantern" viewBox="0 0 120 255" aria-hidden="true"><use href="#lamp"/></svg>
+    <svg class="lantern right" viewBox="0 0 120 255" aria-hidden="true"><use href="#lamp"/></svg>
+    <div class="hero">
+      <svg class="moon" viewBox="0 0 100 100" aria-hidden="true"><use href="#crescent"/></svg>
+      <p class="label" data-ml="അല്ലാഹുവിന്റെ അനുഗ്രഹത്താൽ">With the blessings of Allah</p>
+      <h1>Fathima Hashim <em>&amp;</em> Firoz P S</h1>
+      <p class="italic" data-ml="ഞങ്ങളുടെ വിവാഹത്തിലേക്ക് ഹൃദയപൂർവം സ്വാഗതം">Join us for our wedding</p>
+      <svg class="ornament" viewBox="0 0 160 48" aria-hidden="true">
+        <path d="M0 24H48L60 18L72 24L60 30L48 24M160 24H112L100 18L88 24L100 30L112 24" fill="none" stroke="currentColor"/>
+        <use href="#flower" transform="translate(80 24) scale(.48)"/>
+      </svg>
+    </div>
+    <a href="#date" class="down label" data-ml="തീയതി അറിയാം">Discover the date</a>
+  </header>
+  <section id="date" class="chapter">
+    <span class="thread" aria-hidden="true"></span>
+    <p class="label" data-ml="വിവാഹ ദിനം">Our wedding day</p>
+    <h2 data-ml="ആഘോഷം തുടങ്ങട്ടെ!">Let the festivities begin!</h2>
+    <p class="copy" data-ml="ഞങ്ങളുടെ സന്തോഷത്തിൽ പങ്കുചേരാൻ നിങ്ങളെയും കുടുംബത്തെയും സ്നേഹപൂർവം ക്ഷണിക്കുന്നു.">Together with our families, we’d love to have you beside us as we begin our life together.</p>
+    <div class="ticket">
+      <span class="label" data-ml="ശനിയാഴ്ച">Saturday</span>
+      <strong data-ml="2027 ഏപ്രിൽ 3">3 April 2027</strong>
+      <span data-ml="വൈകുന്നേരം 5:30">5:30 PM</span>
+      <canvas id="foil" aria-hidden="true"></canvas>
+    </div>
+    <button id="reveal" class="link" data-ml="അല്ലെങ്കിൽ വിവാഹ തീയതി കാണാൻ ഇവിടെ തൊടുക">Or tap here to see our wedding date</button>
+    <div class="clock">
+      <div><b>00</b><span class="label" data-ml="ദിവസം">Days</span></div>
+      <div><b>00</b><span class="label" data-ml="മണിക്കൂർ">Hours</span></div>
+      <div><b>00</b><span class="label" data-ml="മിനിറ്റ്">Minutes</span></div>
+      <div><b>00</b><span class="label" data-ml="സെക്കൻഡ്">Seconds</span></div>
+    </div>
+    <button class="calendar pill primary" data-ml="കലണ്ടറിൽ ചേർക്കുക">Add to calendar</button>
+  </section>
+  <section class="blessing">
+    <svg class="ornament" viewBox="0 0 180 56" aria-hidden="true">
+      <path pathLength="1" fill="none" stroke="currentColor" stroke-width="1.3" d="M0 37Q36 25 59 42T90 32Q68 5 50 15Q65 49 90 32Q108 4 90 1Q72 4 90 32Q115 49 130 15Q112 5 90 32Q98 59 121 42T180 37"/>
+    </svg>
+    <div lang="ar" dir="rtl" style="font:2rem/1.8 serif">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+    <p data-ml="“അവൻ നിങ്ങൾക്കിടയിൽ സ്നേഹവും കാരുണ്യവും ഉണ്ടാക്കി.”">“And He placed between you affection and mercy.”</p>
+    <span class="label" data-ml="ഖുർആൻ · അർറൂം 30:21">Qur’an · Ar-Rum 30:21</span>
+  </section>
+  <section id="venue" class="chapter">
+    <svg class="ornament" viewBox="0 0 180 70" aria-hidden="true">
+      <path pathLength="1" stroke="currentColor" fill="none" d="M4 53H52V38L62 26L72 38V53H80V37Q57 23 90 3Q123 23 100 37V53H108V38L118 26L128 38V53H176M0 60Q20 56 38 60T76 60T114 60T152 60T180 60M49 67H131"/>
+    </svg>
+    <p class="label" data-ml="വേദി">The venue</p>
+    <h2>Alfa Horizon</h2>
+    <p class="copy" data-ml="ഗോശ്രീ റോഡ്, ഐ.സി.ടി.ടി.ക്ക് എതിർവശം, വല്ലാർപാടം, എറണാകുളം, കേരളം 682504">Goshree Road, opposite ICTT, Vallarpadam, Ernakulam, Kerala 682504</p>
+    <iframe loading="lazy" title="Alfa Horizon, Vallarpadam" src="https://maps.google.com/maps?q=Alfa%20Horizon%20Vallarpadam%20Ernakulam%20682504&amp;z=15&amp;output=embed"></iframe>
+    <div class="actions">
+      <a class="primary pill" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Alfa+Horizon+Goshree+Road+Vallarpadam+Ernakulam+682504" data-ml="വഴി കാണുക">Get directions ↗</a>
+    </div>
+  </section>
+  <section class="chapter" id="rsvp">
+    <span class="thread" aria-hidden="true"></span>
+    <p class="label">RSVP</p>
+    <h2 data-ml="നിങ്ങളും വരുമല്ലോ?">Will you join us?</h2>
+    <p class="copy" data-ml="വിരുന്നിന് എത്ര പേർ എത്തുമെന്ന് അറിയിക്കുമല്ലോ.">Please let us know how many places to set for you.</p>
+    <form id="reply" class="panel">
+      <label><span data-ml="നിങ്ങളുടെ പേര്">Your name</span><input name="name" required autocomplete="name" maxlength="120" pattern=".*\S.*"></label>
+      <label><span data-ml="വാട്സ്ആപ്പ് നമ്പർ (നിർബന്ധമില്ല)">WhatsApp number (optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      <fieldset><legend data-ml="പങ്കെടുക്കുമോ?">Can you attend?</legend>
+        <div class="choices">
+          <label class="pill"><input type="radio" required name="status" value="attending"><span data-ml="അതെ, തീർച്ചയായും വരും">Yes, definitely</span></label>
+          <label class="pill"><input type="radio" name="status" value="declining"><span data-ml="വരാൻ കഴിയില്ല">Sorry, I can’t</span></label>
+        </div>
+      </fieldset>
+      <label id="party"><span data-ml="നിങ്ങളടക്കം ആകെ എത്ര പേർ?">Guest count (including you)</span>
+        <select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select>
+      </label>
+      <label><span data-ml="സ്വകാര്യ സന്ദേശം (നിർബന്ധമില്ല)">Private note (optional)</span><textarea name="note" maxlength="1500"></textarea></label>
+      <button class="pill primary" data-ml="മറുപടി അയയ്ക്കുക">Send RSVP</button>
+      <p role="alert"></p>
+    </form>
+    <div class="panel" id="summary" tabindex="-1" hidden>
+      <h3 data-ml="നന്ദി!">Thank you!</h3><p id="receipt"></p>
+      <button class="link" id="edit" data-ml="മറുപടി തിരുത്തുക">Change my reply</button>
+    </div>
+  </section>
+  <footer>
+    <svg class="moon" viewBox="0 0 100 100" aria-hidden="true"><use href="#crescent"/></svg>
+    <p class="italic" data-ml="നിങ്ങളുടെ സാന്നിധ്യത്തിനും പ്രാർത്ഥനകൾക്കും നന്ദി.">Thank you for keeping us in your prayers.</p>
+    <h2>Fathima &amp; Firoz</h2>
+    <p class="label">03 · 04 · 2027</p>
+    <div class="actions"><a class="pill" href="#top" data-ml="മുകളിലേക്ക്">Back to top ↑</a></div>
+  </footer>
+</main>
+<script>
+const RSVP_URL = 'https://script.google.com/macros/s/AKfycby55YJfoLwybLW5vgDvILABIay-8_5W5KB2YsQVvbmmMpOEoC2SRXItThiyNX1B7uAyNQ/exec';
+const $ = selector => document.querySelector(selector);
+const t = en => en;
+const motion=matchMedia('(prefers-reduced-motion: no-preference)');
+for(const side of ['first','last']){
+  $('#cover').insertAdjacentHTML('beforeend',`<svg class="botanical ${side}" viewBox="0 0 265 265" aria-hidden="true"><use href="#corner"/></svg>`);
+}
+for(let angle=0;angle<360;angle+=15){
+  $('.halo svg').insertAdjacentHTML('beforeend',`<use href="#lace" transform="rotate(${angle})"/>`);
+}
+const arrivals=new IntersectionObserver(entries=>{
+  for(const entry of entries){
+    if(!entry.isIntersecting) continue;
+    entry.target.classList.add('arrived');
+    arrivals.unobserve(entry.target);
+  }
+},{rootMargin:'0px 0px -5% 0px'});
+document.querySelectorAll('section,footer').forEach(el=>arrivals.observe(el));
+
+function lights(parent,count){
+  const layer=document.createElement('div');
+  layer.className='lights';
+  layer.setAttribute('aria-hidden','true');
+  for(let i=0;i<count;i++){
+    const dot=document.createElement('i');
+    const size=1+Math.random()*2;
+    dot.style.cssText=`
+      left:${Math.random()*100}%;top:${Math.random()*100}%;
+      width:${size}px;height:${size}px;
+      animation-delay:${-Math.random()*12}s;animation-duration:${4+Math.random()*7}s`;
+    layer.append(dot);
+  }
+  parent.prepend(layer);
+}
+function scatter(el){
+  if(!motion.matches) return;
+  const box=el.getBoundingClientRect();
+  for(let i=0;i<22;i++){
+    const petal=document.createElement('i');
+    const angle=i*2*Math.PI/22, radius=80+Math.random()*110;
+    petal.style.cssText=`position:fixed;z-index:12;pointer-events:none;left:${box.left+box.width/2}px;top:${box.top+box.height/2}px;width:6px;height:11px;border-radius:90% 0;background:${i%2?'#f8d498':'#fff3d9'}`;
+    document.body.append(petal);
+    const x=Math.cos(angle)*radius,y=Math.sin(angle)*radius;
+    const drift=petal.animate([
+      {transform:'scale(.1)',opacity:0},
+      {transform:`translate(${x*.75}px,${y*.75-36}px) rotate(${angle}rad)`,opacity:.9,offset:.35},
+      {transform:`translate(${x}px,${y+65}px) rotate(${angle+3}rad)`,opacity:0}
+    ],{duration:1600+Math.random()*850,easing:'ease-out'});
+    drift.onfinish=()=>petal.remove();
+  }
+}
+$('#open').onclick = () => {
+  scatter($('.seal'));
+  $('#cover').classList.add('open');
+  $('#cover').inert = true;
+  document.body.classList.remove('locked');
+  $('main').inert = false;
+  const target = document.getElementById(location.hash.slice(1)) || $('#top');
+  target.scrollIntoView({behavior:'instant'});
+  target.focus({preventScroll:true});
+};
+
+const sky = $('#sky');
+lights($('.night'),48);
+function drawSky() {
+  const ctx = sky.getContext('2d');
+  const w = sky.clientWidth, h = sky.clientHeight;
+  sky.width = w * 2;
+  sky.height = h * 2;
+  ctx.scale(2,2);
+  for (let i=0; i<125; i++) {
+    ctx.fillStyle = `rgba(255,240,210,${.13 + Math.random()*.55})`;
+    ctx.beginPath();
+    ctx.arc(Math.random()*w,Math.random()*h,Math.random()*.95,0,Math.PI*2);
+    ctx.fill();
+  }
+}
+new ResizeObserver(drawSky).observe(sky);
+
+// One continuous stem on each side, with fuller clusters near the opening and closing.
+const garden=$('.garden');
+function growGarden(){
+  const width=garden.clientWidth,height=garden.clientHeight;
+  const heroHeight=$('#top').offsetHeight;
+  const margin=Math.max(12,Math.min(230,(width-690)/2));
+  const spacing=Math.min(56,Math.max(32,width*.05));
+  const sides=[0,1].map(side=>{
+    let stem='', foliage='';
+    for(let y=-30,i=0;y<height+spacing;y+=spacing,i++){
+      const phase=y/130+side*2;
+      const cluster=Math.exp(-(((y-heroHeight*.81)/(heroHeight*.088))**2))+
+        Math.exp(-(((y-height+32)/100)**2))+.45*Math.exp(-((y/110)**2));
+      const spread=Math.min(185,width*.22)*cluster;
+      const x=(margin+spread)*(.51+.32*Math.sin(phase)+.13*Math.cos(phase*2.4));
+      const scale=Math.min(1.55,.33+margin/210+cluster*.66);
+      stem+=`${i?'L':'M'}${x.toFixed(1)} ${y}`;
+      const turn=i%2?28:-81;
+      const angle=turn+Math.sin(phase*3)*23;
+      const opacity=Math.min(.96,.23+margin/500+cluster*.59);
+      foliage+=`<g transform="translate(${x} ${y}) scale(${scale})" opacity="${opacity}">
+        <use href="#gardenLeaf" transform="rotate(${angle})"/>
+        <use href="#leaf" color="#efd696" transform="rotate(${angle+45}) scale(.84)"/>
+        ${(i+side)%4===0||cluster>.46?`<use href="#flower" transform="rotate(${i*29}) scale(${.56+.29*Math.cos(i)})"/>`:''}
+      </g>`;
+    }
+    return `<svg width="${width/2}" height="${height}"><path d="${stem}" stroke="#e0c38a" opacity=".32" fill="none"/>${foliage}</svg>`;
+  });
+  garden.innerHTML=sides.join('');
+}
+new ResizeObserver(growGarden).observe(garden);
+
+const foil = $('#foil'), pen = foil.getContext('2d');
+function paintFoil() {
+  const w=foil.clientWidth,h=foil.clientHeight;
+  foil.width=w*2;
+  foil.height=h*2;
+  pen.scale(2,2);
+  const gold=pen.createLinearGradient(0,0,w,h);
+  ['#ab7640','#ffe4ac','#dfad65','#ffdfaa','#bc8446'].forEach((c,i)=>gold.addColorStop(i/4,c));
+  pen.fillStyle=gold;
+  pen.fillRect(0,0,w,h);
+  pen.fillStyle='#70491a22';
+  for(let i=0;i<8000;i++) pen.fillRect(Math.random()*w,Math.random()*h,1,1);
+  pen.fillStyle='#49341f';
+  pen.textAlign='center';
+  pen.font='italic 32px Georgia';
+  pen.fillText('F & F',w/2,h/2-14);
+  pen.font='500 16px sans-serif';
+  pen.fillText(t('Scratch here to reveal','വിവാഹ തീയതി അറിയാൻ'),w/2,h/2+16,w-32);
+  pen.fillText(t('our wedding date','ഇവിടെ ഉരയ്ക്കൂ'),w/2,h/2+39,w-32);
+  pen.globalCompositeOperation='destination-out';
+}
+new ResizeObserver(paintFoil).observe(foil);
+function reveal() {
+  scatter($('.ticket'));
+  $('.ticket').classList.add('revealed');
+  $('#reveal').hidden=true;
+}
+$('#reveal').onclick=reveal;
+foil.onpointerdown=e=>{foil.setPointerCapture(e.pointerId); scratch(e)};
+function scratch(e) {
+  if(!foil.hasPointerCapture(e.pointerId)) return;
+  pen.beginPath();
+  pen.arc(e.offsetX,e.offsetY,28,0,2*Math.PI);
+  pen.fill();
+}
+foil.onpointermove=scratch;
+foil.onpointerup=()=>{
+  const pixels=pen.getImageData(0,0,foil.width,foil.height).data;
+  let count=0;
+  for(let i=3;i<pixels.length;i+=64) if(!pixels[i]) count++;
+  if(count*64>pixels.length*.32) reveal();
+};
+function countdown() {
+  const seconds=Math.max(0,Math.floor((Date.parse('2027-04-03T12:00:00Z')-Date.now())/1000));
+  const values=[seconds/86400,seconds/3600%24,seconds/60%60,seconds%60];
+  document.querySelectorAll('.clock b').forEach((el,i)=>el.textContent=String(Math.floor(values[i])).padStart(2,'0'));
+}
+countdown();
+setInterval(countdown,1000);
+
+// Three-beat phrases in A Nahawand. Each pair gives an eighth-note offset and pitch.
+const melody=[
+  [[0,12],[3,15],[4,19]],[[0,17],[2.5,15],[4,14]],
+  [[0,12],[2,7],[4,8],[5,12]],[[0,11],[3,7]],
+  [[0,12],[2,15],[4,19]],[[0,22],[2,19],[4,17]],
+  [[0,15],[3,14],[4,12]],[[0,11],[4,7],[5,11]],
+  [[0,12],[1,14],[2,15],[4,19]],[[0,24],[3,22],[4,19]],
+  [[0,20],[2,19],[4,17]],[[0,15],[3,12]],
+  [[0,17],[2,15],[3,14],[4,12]],[[0,11],[2,8],[4,7]],
+  [[0,12],[3,7],[4,3]],[[0,0],[4,7],[5,11]]
+];
+const chords=[[-12,-5,3],[-2,5,10],[-4,0,3],[-5,-1,2],
+              [-12,-5,3],[-2,2,5],[-4,0,3],[-5,-1,2],
+              [-12,-5,3],[-9,-2,7],[-7,0,8],[-4,0,3],
+              [-7,0,8],[-5,-1,2],[-12,-5,3],[-12,-5,0]];
+function weddingMusic(ctx){
+  const master=ctx.createGain(), echo=ctx.createDelay();
+  const room=ctx.createGain(), tone=ctx.createBiquadFilter();
+  master.gain.value=0;
+  master.connect(ctx.destination);
+  tone.frequency.value=2700;
+  echo.delayTime.value=.44;
+  room.gain.value=.12;
+  tone.connect(master);
+  tone.connect(echo).connect(room).connect(master);
+  const eighth=60/68/2;
+  const pitch=n=>220*2**(n/12);
+  const strings=ctx.createPeriodicWave(new Float32Array(7),new Float32Array([0,1,.32,.21,.12,.07,.03]));
+  function note(at,hz,level,attack,length,hold=0,wave){
+    const osc=ctx.createOscillator(), env=ctx.createGain();
+    if(wave) osc.setPeriodicWave(wave);
+    osc.frequency.value=hz;
+    env.gain.setValueAtTime(0,at);
+    env.gain.linearRampToValueAtTime(level,at+attack);
+    if(hold) env.gain.linearRampToValueAtTime(level*.72,at+attack+hold);
+    env.gain.exponentialRampToValueAtTime(.0001,at+length);
+    osc.connect(env).connect(tone);
+    osc.start(at);
+    osc.stop(at+length);
+  }
+  function bar(at,index){
+    const phrase=index%melody.length;
+    const chord=chords[phrase];
+    const lift=phrase>=8 && phrase<14;
+    for(const [i,n] of chord.entries()){
+      const hz=pitch(n);
+      note(at,hz,.027,lift ? .55 : .95,4.1,1.2,strings);
+      note(at,hz*.997,.014,1.1,4,1,strings);
+      const pluck=at+i*eighth*(lift?1:2);
+      note(pluck,hz,.056,.012,2.2);
+      note(pluck,hz*2.004,.019,.01,.86);
+      if(lift) note(pluck+3*eighth,hz*2,.024,.014,1.45);
+    }
+    for(const [step,n] of melody[phrase]){
+      const start=at+step*eighth, hz=pitch(n);
+      const velocity=step===0?1:.72;
+      note(start,hz,.072*velocity,.021,3.5);
+      note(start+.004,hz*1.002,.031*velocity,.028,2.9);
+      note(start,hz*2.001,.021*velocity,.01,1.7);
+      note(start,hz*3.008,.008*velocity,.008,.7);
+    }
+  }
+  let next=ctx.currentTime+.06,index=0;
+  master.gain.linearRampToValueAtTime(.65,next+1.2);
+  function schedule(){
+    if(next<ctx.currentTime) next=ctx.currentTime+.04;
+    while(next<ctx.currentTime+1.8){
+      bar(next,index++);
+      next+=6*eighth;
+    }
+  }
+  schedule();
+  const timer=setInterval(schedule,400);
+  return ()=>{
+    clearInterval(timer);
+    master.gain.cancelAndHoldAtTime(ctx.currentTime);
+    master.gain.linearRampToValueAtTime(0,ctx.currentTime+.25);
+    setTimeout(()=>ctx.close(),300);
+  };
+}
+let stopMusic;
+const music=$('#music');
+music.onclick=async()=>{
+  music.disabled=true;
+  try{
+    if(stopMusic){
+      stopMusic();
+      stopMusic=null;
+    }else{
+      const ctx=new AudioContext();
+      await ctx.resume();
+      stopMusic=weddingMusic(ctx);
+    }
+    music.setAttribute('aria-pressed',String(!!stopMusic));
+  }finally{
+    music.disabled=false;
+  }
+};
+function calendar(){
+  const ics=[
+    'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Fathima and Firoz//Wedding//EN',
+    'BEGIN:VEVENT','UID:9c672a91-20f8-4299-8273-52a97f6abaaf',
+    'DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d{3}/g,''),
+    'DTSTART:20270403T120000Z',
+    'SUMMARY:Wedding — Fathima Hashim & Firoz P S',
+    'LOCATION:Alfa Horizon\\, Goshree Rd\\, opposite ICTT\\, Vallarpadam\\,',
+    '  Ernakulam\\, Kerala 682504',
+    'DESCRIPTION:Wedding of Fathima Hashim and Firoz P S.',
+    'BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY',
+    'DESCRIPTION:Fathima and Firoz’s wedding is in one week.',
+    'END:VALARM','END:VEVENT','END:VCALENDAR',''
+  ].join('\r\n');
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'}));
+  link.download='fathima-firoz-wedding.ics';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+}
+document.querySelectorAll('.calendar').forEach(button=>button.onclick=calendar);
+
+const reply=$('#reply'),key='firoz_fathima_rsvp_v2';
+new IntersectionObserver(([entry])=>{
+  $('.tools').classList.toggle('reading-form',entry.isIntersecting);
+}).observe($('#rsvp'));
+let saved;
+function receipt(){
+  const text=saved.status==='attending'
+    ? t(`We look forward to seeing you on 3 April. Guests: ${saved.guests}.`,`ഏപ്രിൽ 3 ന് കാണാം. അതിഥികൾ: ${saved.guests}.`)
+    : t('We’ll miss you and keep you in our thoughts.','നിങ്ങളുടെ സാന്നിധ്യം ഞങ്ങൾക്ക് നഷ്ടമാകും.');
+  $('#receipt').textContent=saved.name+' · '+text;
+}
+function confirmReply(data){
+  saved=data;
+  receipt();
+  reply.hidden=true;
+  $('#summary').hidden=false;
+}
+reply.onchange=()=>$('#party').hidden=reply.elements.status.value==='declining';
+try{
+  const previous=JSON.parse(localStorage.getItem(key));
+  if(RSVP_URL && previous?.url===RSVP_URL){
+    for(const field of ['name','phone','status','guests','note']){
+      if(previous[field]) reply.elements[field].value=previous[field];
+    }
+    reply.dataset.id=previous.id;
+    reply.onchange();
+    confirmReply(previous);
+  }
+}catch{}
+$('#edit').onclick=()=>{
+  reply.hidden=false;
+  $('#summary').hidden=true;
+  reply.elements.namedItem('name').focus();
+};
+async function send(event){
+  event.preventDefault();
+  const form=event.currentTarget,button=form.querySelector('button'),alert=form.querySelector('[role=alert]');
+  if(button.disabled) return;
+  if(!RSVP_URL){
+    alert.textContent=t('Online replies are not open yet. Please contact the hosts directly.','ഇപ്പോൾ ഓൺലൈനായി അയയ്ക്കാനാവില്ല. ദയവായി ഞങ്ങളെ നേരിട്ട് ബന്ധപ്പെടുക.');
+    return;
+  }
+  const data=Object.fromEntries(new FormData(form));
+  data.name=data.name.trim();
+  data.note=data.note.trim();
+  if(data.status==='declining') data.guests=0;
+  form.dataset.id ||= Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,'0')).join('');
+  data.id=form.dataset.id;
+  alert.textContent='';
+  const originalLabel=button.textContent;
+  button.textContent=t('Sending…','അയയ്ക്കുന്നു…');
+  for(const field of form.elements) field.disabled=true;
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),30000);
+  try{
+    const result=await fetch(RSVP_URL,{method:'POST',body:new URLSearchParams(data),signal:controller.signal});
+    if(!result.ok || (await result.json()).ok!==true) throw new Error();
+    try{localStorage.setItem(key,JSON.stringify({...data,url:RSVP_URL}))}catch{}
+    confirmReply(data);
+    $('#summary').focus();
+    scatter($('#summary'));
+  }catch{
+    alert.textContent=t('We couldn’t confirm delivery. Please try again or contact us directly.','അയച്ചതായി ഉറപ്പാക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.');
+  }finally{
+    clearTimeout(timeout);
+    for(const field of form.elements) field.disabled=false;
+    button.textContent=originalLabel;
+  }
+}
+reply.onsubmit=send;
+</script>
+</body>
+</html>
